@@ -12,6 +12,6 @@ bookingStatus: "String",
 price: BigDecimal,
 showId: "String",
 movieName: "String",
-seatNo: "String[]"
+bookSeats: "List<String>"
 }
 ```
