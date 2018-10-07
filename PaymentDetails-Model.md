@@ -1,18 +1,17 @@
 ```
 PaymentDetails:
 {
+emailId:"String",
+theatreName: "String",
 paymentId:"String",
 date: Date;
 time: "String",
 city: "String",
-location: "String",
 bookingId: "String",
 bookingStatus: "String",
-description: "String",
 price: BigDecimal,
 showId: "String",
-termsAndConditions: "String",
 movieName: "String",
-seatNo: "String"
+seatNo: "String[]"
 }
 ```
